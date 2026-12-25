@@ -8,18 +8,26 @@ client = OpenAI(api_key=os.getenv("API_KEY"), base_url=os.getenv("BASE_URL"))
 model = os.getenv("MODEL")
 
 print(f"🤖 Chatting with {model}. Type your question below.")
-question = input("💬 What would you like me to help you with? \nQ: ").strip()
+print("Ask another question after each answer, or type 'exit' to quit.\n")
 
-if not question:
-    raise SystemExit("Please enter a question.")
+messages = []
 
-response = client.chat.completions.create(
-    model=model,
-    messages=[
-        {"role": "user", "content": question}
-    ]
-)   
+while True:
+    question = input("💬 Q: ").strip()
 
-result = response.choices[0].message.content
-print(f"\n✨ Answer from {model}:\n")
-print(result)
+    if question.lower() in {"exit", "quit"}:
+        print("👋 Goodbye!")
+        break
+
+    if not question:
+        continue
+
+    messages.append({"role": "user", "content": question})
+    response = client.chat.completions.create(
+        model=model,
+        messages=messages
+    )
+
+    result = response.choices[0].message.content or "(No response returned.)"
+    messages.append({"role": "assistant", "content": result})
+    print(f"\n✨ Answer from {model}:\n{result}\n")
