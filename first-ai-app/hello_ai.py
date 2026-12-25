@@ -5,13 +5,21 @@ import os
 load_dotenv()
 
 client = OpenAI(api_key=os.getenv("API_KEY"), base_url=os.getenv("BASE_URL"))
+model = os.getenv("MODEL")
+
+print(f"🤖 Chatting with {model}. Type your question below.")
+question = input("💬 What would you like me to help you with? \nQ: ").strip()
+
+if not question:
+    raise SystemExit("Please enter a question.")
 
 response = client.chat.completions.create(
-    model=os.getenv("MODEL"),
+    model=model,
     messages=[
-        {"role": "user", "content": "Hello! Can you help me with a simple Python code snippet to reverse a string?"}
+        {"role": "user", "content": question}
     ]
 )   
 
 result = response.choices[0].message.content
+print(f"\n✨ Answer from {model}:\n")
 print(result)
