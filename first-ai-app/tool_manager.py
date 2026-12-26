@@ -1,6 +1,16 @@
 from typing import Dict, List
+from pathlib import Path
 
 from tools import get_date_time, read_file_contents
+
+
+def _find_file_path(question: str):
+    for token in reversed(question.split()):
+        file_path = token.strip("\"'`.,!?;:()[]{}")
+        suffix = Path(file_path).suffix
+        if suffix and suffix[1:].isalnum():
+            return file_path
+    return None
 
 
 def prepare_model_turn(question: str, messages: List[Dict[str, str]]) -> bool:
@@ -17,7 +27,9 @@ def prepare_model_turn(question: str, messages: List[Dict[str, str]]) -> bool:
 
     user_message = question
     if "summarize" in question_lower or "explain" in question_lower:
-        file_path = input("📄 File path: ").strip()
+        file_path = _find_file_path(question)
+        if not file_path:
+            file_path = input("📄 File path: ").strip()
         if not file_path:
             print("A file path is required for summarize/explain requests.\n")
             return False
