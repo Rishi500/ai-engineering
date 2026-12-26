@@ -1,45 +1,45 @@
-001 | Software engineering applies disciplined methods to building software.
-002 | Requirements describe what a system should do and its constraints.
+001 | Software engineering applies disciplined methods to building and maintaining software. It combines problem understanding, design, implementation, testing, release, and ongoing support rather than focusing only on writing code.
+002 | Requirements describe what a system should do and the limits it must respect. Clear requirements help a team decide what to build and how to tell whether it works.
 003 | Functional requirements specify behaviors or services.
-004 | Nonfunctional requirements describe qualities such as reliability.
-005 | Stakeholders help clarify the problems a product should solve.
+004 | Nonfunctional requirements describe qualities such as reliability, security, accessibility, and performance. They often shape architecture because they affect the whole system rather than one feature.
+005 | Stakeholders help clarify the problems a product should solve. Talking with users can uncover needs that are missing from an initial feature request.
 006 | User stories describe a capability from a user's perspective.
 007 | Acceptance criteria make completion conditions more testable.
 008 | A product backlog prioritizes proposed work.
-009 | Small, reviewable tasks are easier to estimate and validate.
-010 | Technical debt is the future cost of expedient design choices.
-011 | A software architecture describes major components and interactions.
-012 | Modularity separates a system into parts with defined responsibilities.
+009 | Small, reviewable tasks are easier to estimate, test, and discuss. They also make it simpler to identify which change caused a problem.
+010 | Technical debt is the future cost of expedient design choices. Like financial debt, it can be worthwhile temporarily, but accumulated shortcuts make later changes slower and riskier.
+011 | A software architecture describes major components and their interactions. A useful architecture makes important constraints visible and supports likely changes without adding needless complexity.
+012 | Modularity separates a system into parts with defined responsibilities. A change can then stay within one part instead of requiring edits throughout the application.
 013 | High cohesion keeps related responsibilities together.
 014 | Low coupling limits dependencies between components.
 015 | An interface defines how software components communicate.
 016 | Encapsulation hides internal details behind a public contract.
 017 | Abstraction exposes essential behavior while hiding implementation detail.
-018 | A monolith packages many capabilities into one deployable application.
-019 | Microservices divide an application into independently deployable services.
-020 | Distributed systems require attention to network failures and latency.
+018 | A monolith packages many capabilities into one deployable application. It can be simpler to build and operate early on because components can call each other without network boundaries.
+019 | Microservices divide an application into independently deployable services. They can support independent scaling and ownership, but add network, deployment, monitoring, and data-coordination costs.
+020 | Distributed systems require attention to network failures and latency because components communicate over fallible links. A remote call can be slow, fail, or succeed even when its response is lost.
 021 | An API defines rules for software-to-software interaction.
 022 | REST APIs commonly expose resources through HTTP methods.
 023 | GraphQL lets clients request selected fields from a graph.
 024 | API versioning can help manage incompatible contract changes.
-025 | Input validation checks data before application logic uses it.
-026 | Clear error messages help clients recover from failed requests.
+025 | Input validation checks data before application logic uses it. Rejecting invalid or unexpected values early prevents confusing downstream failures and protects important invariants.
+026 | Clear error messages explain what failed and, when possible, how to correct it. They should avoid exposing secrets or internal implementation details.
 027 | Idempotent operations can be repeated without changing the outcome.
 028 | Pagination limits the amount of data returned in one response.
-029 | Authentication verifies the identity of a user or service.
-030 | Authorization determines which actions an identity may perform.
-031 | Least privilege grants only the permissions needed for a task.
+029 | Authentication verifies the identity of a user or service, often with a password, key, or multi-factor challenge. It answers the question, "Who is making this request?"
+030 | Authorization determines which actions an identity may perform after authentication. It answers, "What is this identity allowed to do?"
+031 | Least privilege grants only the permissions needed for a task and no more. Limiting permissions reduces the impact of mistakes or compromised accounts.
 032 | Secrets should be kept out of source code and logs.
 033 | Encryption protects data while it is stored or transmitted.
 034 | Secure defaults reduce risk when systems are first configured.
 035 | Dependency updates can include fixes and compatibility changes.
 036 | A package manager resolves and installs project dependencies.
 037 | A lockfile records exact dependency versions for repeatable installs.
-038 | Version control records the history of source code changes.
-039 | Git branches allow work to proceed independently before integration.
-040 | A commit should describe a coherent change.
-041 | Code review can catch defects and share technical knowledge.
-042 | Continuous integration runs automated checks on proposed changes.
+038 | Version control records the history of source code changes so a team can compare, recover, and explain earlier states. Git is a widely used distributed version-control system.
+039 | Git branches allow work to proceed independently before integration. Keeping branches focused and integrating them regularly can reduce difficult conflicts.
+040 | A commit should describe a coherent change. Small commits are easier to review, test, and revert than a single unrelated bundle.
+041 | Code review can catch defects and share technical knowledge. Useful reviews discuss correctness, clarity, and maintainability rather than personal preferences.
+042 | Continuous integration runs automated checks on proposed changes. Finding failures soon after a change usually makes their cause easier to locate.
 043 | Continuous delivery automates preparing software for release.
 044 | A build converts source code into a runnable artifact.
 045 | Reproducible builds produce consistent outputs from the same inputs.
@@ -47,38 +47,38 @@
 047 | A deployment moves a software version into an environment.
 048 | Rollbacks restore a previously deployed version after a failure.
 049 | Feature flags can enable functionality gradually.
-050 | Observability uses logs, metrics, and traces to inspect systems.
+050 | Observability uses logs, metrics, and traces to understand a running system. These signals help teams investigate behavior that was not fully anticipated during development.
 051 | Logs record events that occur while software runs.
 052 | Metrics summarize numeric measurements over time.
 053 | Traces show how a request moves through distributed components.
 054 | An alert should identify an actionable operational condition.
-055 | A service-level objective states a target for service reliability.
-056 | Latency measures the time taken to complete an operation.
+055 | A service-level objective states a measurable target for service reliability, such as a percentage of successful requests. It helps teams balance reliability work against new features.
+056 | Latency measures the time taken to complete an operation. High average speed can still hide a poor experience if a small share of requests is extremely slow.
 057 | Throughput measures completed work over a period of time.
 058 | Capacity planning estimates resources needed for expected demand.
-059 | Caching stores reusable results to reduce repeated work.
-060 | Cache invalidation determines when stored results become stale.
-061 | A database schema defines tables, fields, and relationships.
+059 | Caching stores reusable results so repeated requests can avoid expensive work. It can reduce response time and load, but introduces a second copy of data.
+060 | Cache invalidation determines when stored results become stale and need to be refreshed. Incorrect invalidation can show old information even when the underlying data changed.
+061 | A database schema defines how information is organized into fields, records, and relationships. A clear schema makes data rules easier to understand and enforce.
 062 | A primary key uniquely identifies a database record.
-063 | An index can speed up selected database queries.
-064 | Transactions group database operations into a logical unit.
+063 | An index can speed up selected database queries by helping the database find rows without scanning every record. Indexes use storage and can make writes slower, so they should match real query patterns.
+064 | Transactions group database operations into a logical unit. They help ensure related changes succeed together or are rolled back together.
 065 | Backups help restore data after loss or corruption.
 066 | Database migrations evolve schemas in controlled steps.
 067 | Normalization reduces unnecessary duplication in relational data.
 068 | Denormalization can trade storage for simpler or faster reads.
-069 | A test checks whether software behavior matches expectations.
-070 | Unit tests focus on small pieces of isolated behavior.
-071 | Integration tests check interactions between components.
-072 | End-to-end tests exercise complete user workflows.
-073 | A regression test protects behavior that previously worked.
+069 | A test checks whether software behavior matches expectations. Tests provide fast feedback and make it safer to change code as requirements evolve.
+070 | Unit tests focus on small pieces of isolated behavior, such as a function's output for selected inputs. They are usually quick and help pinpoint logic errors.
+071 | Integration tests check whether components work together, including their boundaries and data exchange. They can catch problems that isolated unit tests cannot see.
+072 | End-to-end tests exercise complete user workflows through the application. They provide realistic confidence but are often slower and more sensitive to environment changes.
+073 | A regression test protects behavior that previously worked. It is especially useful after fixing a bug because it checks that the same failure does not return.
 074 | Test data should make the expected result clear.
 075 | Mock objects can replace dependencies in focused tests.
-076 | Code coverage measures which code ran during tests.
-077 | High coverage alone does not guarantee useful tests.
+076 | Code coverage measures which code ran during tests, not whether the tests checked its important outcomes. Coverage is a diagnostic signal, not a quality guarantee.
+077 | High coverage alone does not guarantee useful tests; weak assertions can execute code without detecting wrong results. Tests should verify meaningful behavior and edge cases.
 078 | Static analysis examines code without running the application.
 079 | A type checker detects some invalid value usage before execution.
 080 | Linters enforce style rules and identify suspicious patterns.
-081 | Refactoring changes internal structure while preserving external behavior.
+081 | Refactoring changes internal structure while preserving external behavior. It can make future work easier, but tests help confirm that the cleanup did not alter user-visible behavior.
 082 | Readable names make code easier to understand and maintain.
 083 | Small functions can make responsibilities easier to test.
 084 | Comments are most useful when they explain non-obvious reasoning.
@@ -92,9 +92,9 @@
 092 | Responsive layouts adapt interfaces to different screen sizes.
 093 | User research helps teams understand real usage needs.
 094 | Usability testing observes people attempting representative tasks.
-095 | Performance profiling identifies where an application spends resources.
-096 | Optimization should be guided by measured bottlenecks.
-097 | Graceful degradation preserves essential functions during partial failure.
-098 | Incident reviews can identify improvements without assigning blame.
+095 | Performance profiling measures where an application spends time or memory. It helps distinguish real bottlenecks from code that merely looks inefficient.
+096 | Optimization should be guided by measured bottlenecks. Improving an unimportant section can add complexity without making the application noticeably faster.
+097 | Graceful degradation preserves essential functions when a dependency or optional feature fails. A clear fallback is often better than making the entire application unavailable.
+098 | Incident reviews can identify technical and process improvements without assigning blame. Recording causes and follow-up actions helps prevent similar failures.
 099 | Maintenance includes correcting defects and adapting to change.
 100 | Good engineering balances user needs, quality, cost, and time.

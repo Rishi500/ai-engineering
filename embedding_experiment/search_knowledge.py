@@ -21,7 +21,8 @@ def main() -> None:
     print(f"\n🧠 Creating embeddings with {EMBEDDING_MODEL}...")
     embeddings_by_filename = build_embeddings(files)
     print("✅ The document embeddings are ready.")
-    print("📏 Vector size for each document:")
+    vector_size = len(next(iter(embeddings_by_filename.values())))
+    print(f"📏 Each document vector has {vector_size} dimensions.")
     print("\nAsk a question to find the closest file, or type 'exit' to quit.\n")
 
     while True:

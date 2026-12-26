@@ -1,63 +1,63 @@
-001 | Philosophy asks careful questions about knowledge, values, and reality.
-002 | Ethics examines ideas about right action and good character.
-003 | Virtue ethics emphasizes habits and qualities of character.
-004 | Aristotle described flourishing as a central human aim.
-005 | Practical wisdom helps apply principles to particular situations.
-006 | Stoicism distinguishes what people control from what they do not.
-007 | Stoic practice encourages attention to judgments and choices.
+001 | Philosophy asks careful questions about knowledge, values, and reality. It examines assumptions and reasons rather than treating every familiar belief as settled.
+002 | Ethics examines ideas about right action and good character. It asks how people should treat one another and what makes a choice fair or responsible.
+003 | Virtue ethics emphasizes habits and qualities of character, such as honesty, courage, and generosity. It asks what kind of person repeated choices help someone become.
+004 | Aristotle described flourishing as a central human aim, involving the development of human capacities over a whole life. In this view, well-being is more than a passing feeling of pleasure.
+005 | Practical wisdom helps apply principles to particular situations, where values may conflict and details matter. A general rule alone may not settle what a careful choice requires.
+006 | Stoicism distinguishes what people can influence, such as judgments and actions, from what they cannot control, such as the past or another person's choices. The distinction is meant to guide effort, not deny emotion.
+007 | Stoic practice encourages attention to judgments and choices. For example, a person can acknowledge disappointment while deciding how to respond constructively.
 008 | Epictetus wrote about responding thoughtfully to external events.
 009 | Marcus Aurelius recorded reflections on duty and impermanence.
 010 | Stoicism does not require indifference to other people's wellbeing.
-011 | Existentialist thinkers explore freedom, responsibility, and meaning.
-012 | Existentialism often treats choice as a source of responsibility.
+011 | Existentialist thinkers explore freedom, responsibility, and meaning, often in situations where no universal instruction settles every decision. They ask how people can live honestly with uncertainty.
+012 | Existentialism often treats choice as a source of responsibility: choosing a path also means accepting some consequences and giving it significance through action.
 013 | Simone de Beauvoir examined freedom within social conditions.
 014 | Jean-Paul Sartre wrote about commitment and human choice.
-015 | Absurdism considers the tension between seeking meaning and uncertainty.
-016 | Albert Camus explored the absurd in essays and fiction.
+015 | Absurdism considers the tension between people's desire for clear meaning and a world that may not provide a final answer. It does not require giving up; it asks how to live lucidly despite uncertainty.
+016 | Albert Camus explored the absurd in essays and fiction, including the possibility of finding value in solidarity, attention, and continued engagement with life.
 017 | Humanism emphasizes human dignity and capacities.
 018 | Secular humanism grounds ethics without requiring religious belief.
 019 | Religious traditions offer diverse accounts of purpose and conduct.
 020 | Philosophical traditions differ within as well as across cultures.
-021 | Confucian thought emphasizes relationships, learning, and social responsibility.
-022 | Ren can refer to humaneness or benevolence in Confucian ethics.
-023 | Li concerns appropriate conduct and social ritual in Confucian thought.
-024 | Daoist writings value harmony with the Dao.
-025 | Wu wei is often described as non-forcing or effortless action.
-026 | Buddhist philosophy examines suffering, impermanence, and attachment.
+021 | Confucian thought emphasizes relationships, learning, and social responsibility. Personal character develops partly through how people fulfill responsibilities within families and communities.
+022 | Ren can refer to humaneness or benevolence in Confucian ethics. It concerns treating others with care, not merely following rules mechanically.
+023 | Li concerns appropriate conduct and social ritual in Confucian thought. Thoughtful rituals can express respect and help coordinate relationships.
+024 | Daoist writings value harmony with the Dao, often understood as the way or pattern of nature. They encourage attention to how events unfold rather than forcing every outcome.
+025 | Wu wei is often described as non-forcing or effortless action. It suggests acting with the grain of circumstances instead of using unnecessary strain, not simply doing nothing.
+026 | Buddhist philosophy examines suffering, impermanence, and attachment. Many Buddhist traditions describe practices for understanding these experiences and reducing avoidable suffering.
 027 | Mindfulness can involve attending carefully to present experience.
 028 | The concept of the self is debated across philosophical schools.
-029 | Utilitarian ethics evaluates actions by their consequences.
-030 | Consequentialist theories assess outcomes when judging choices.
-031 | Deontological ethics emphasizes duties and moral rules.
-032 | Immanuel Kant argued that people should be treated as ends.
-033 | Moral dilemmas can involve competing duties or values.
-034 | Ethical reflection benefits from considering affected people.
+029 | Utilitarian ethics evaluates actions by their consequences for well-being. A utilitarian comparison asks which available choice is expected to produce the greatest overall benefit and least harm.
+030 | Consequentialist theories assess outcomes when judging choices. Estimating consequences can be difficult because effects may be uncertain and distributed unevenly.
+031 | Deontological ethics emphasizes duties and moral rules, including limits on what may be done even for a desirable result. It asks whether an action respects obligations and rights.
+032 | Immanuel Kant argued that people should be treated as ends in themselves, not merely as tools for someone else's goals. This principle emphasizes respect for human agency.
+033 | Moral dilemmas can involve competing duties or values, such as honesty and protecting someone from harm. Naming the conflict can clarify why a decision is difficult.
+034 | Ethical reflection benefits from considering affected people, likely outcomes, relevant duties, and whose perspective may be missing. Different ethical frameworks can illuminate different parts of a problem.
 035 | Empathy can help people understand another person's perspective.
 036 | Empathy alone may not resolve a difficult moral question.
 037 | Fairness concerns how benefits and burdens are distributed.
 038 | Justice can refer to fair procedures and fair outcomes.
 039 | Consent respects a person's ability to make informed choices.
 040 | Honesty supports trust but can require thoughtful communication.
-041 | Intellectual humility recognizes the limits of one's knowledge.
-042 | Changing one's mind can be a sign of learning.
-043 | Critical thinking examines reasons, evidence, and assumptions.
-044 | A belief should be open to revision when evidence changes.
-045 | Confirmation bias favors information that supports existing beliefs.
-046 | Asking what would change one's mind can test a conviction.
+041 | Intellectual humility recognizes the limits of one's knowledge without treating all claims as equally credible. It makes room to learn while still asking for evidence.
+042 | Changing one's mind can be a sign of learning when new reasons or evidence justify it. Consistency is not valuable if it requires defending a mistake.
+043 | Critical thinking examines reasons, evidence, and assumptions. It separates what is observed from what is inferred and checks whether the conclusion follows.
+044 | A belief should be open to revision when evidence changes. Updating a view can be more rational than protecting it from every challenge.
+045 | Confirmation bias favors information that supports existing beliefs and discounts contrary evidence. Seeking serious counterarguments can reduce this blind spot.
+046 | Asking what would change one's mind can test a conviction. If no possible evidence could affect it, the belief may not be based on a testable claim.
 047 | A strong argument connects reasons to a clear conclusion.
 048 | A charitable interpretation considers the strongest version of an argument.
 049 | Listening carefully can reveal what another person actually means.
 050 | Disagreement need not prevent respectful conversation.
-051 | Meaning can come from relationships, work, creativity, or service.
-052 | People can hold different reasonable accounts of a meaningful life.
+051 | Meaning can come from relationships, work, creativity, learning, or service. Different sources can matter at different times in one person's life.
+052 | People can hold different reasonable accounts of a meaningful life because they have different histories, commitments, and communities. One person's priorities need not fit everyone.
 053 | Purpose can change as a person's circumstances change.
-054 | Reflecting on values can clarify personal priorities.
+054 | Reflecting on values can clarify personal priorities, especially when two attractive goals compete for limited time. Values can guide a choice without guaranteeing an easy answer.
 055 | Values are broad principles that guide choices.
 056 | Goals turn some values into concrete plans.
-057 | Habits make repeated actions easier to perform.
-058 | Small routines can support long-term commitments.
-059 | A failure can provide information for a future attempt.
-060 | Self-compassion can help people respond constructively to setbacks.
+057 | Habits make repeated actions easier to perform because familiar cues and routines reduce the effort of deciding each time. Habits can support good aims or reinforce unhelpful patterns.
+058 | Small routines can support long-term commitments by turning an abstract intention into a repeatable action. A routine should be adjusted when it no longer fits a person's circumstances.
+059 | A failure can provide information for a future attempt when its causes are examined honestly. It does not by itself define a person's worth or predict every later outcome.
+060 | Self-compassion can help people respond constructively to setbacks by combining honesty about a problem with care for oneself. It is different from denying responsibility.
 061 | Resilience is shaped by skills, relationships, and circumstances.
 062 | Asking for help can be a practical form of agency.
 063 | Rest can support attention and sustained effort.
@@ -66,8 +66,8 @@
 066 | Mortality has led many traditions to reflect on life's priorities.
 067 | Gratitude involves noticing benefits and sources of support.
 068 | Gratitude does not require denying hardship.
-069 | Happiness can mean pleasure, satisfaction, or flourishing.
-070 | These meanings of happiness are not interchangeable.
+069 | Happiness can mean immediate pleasure, life satisfaction, or flourishing over time. Philosophical discussions often distinguish these meanings because they can point toward different choices.
+070 | These meanings of happiness are not interchangeable: a difficult effort can involve little pleasure now yet contribute to a valued long-term goal.
 071 | Pleasure is temporary, while some forms of fulfillment last longer.
 072 | Friendship can involve mutual care and honest support.
 073 | Community can provide belonging and shared responsibility.
@@ -75,20 +75,20 @@
 075 | A balance between solitude and connection differs among people.
 076 | Generosity can express care through time, attention, or resources.
 077 | Boundaries can help people protect their needs and commitments.
-078 | Forgiveness and reconciliation are related but distinct choices.
+078 | Forgiveness and reconciliation are related but distinct choices. A person may let go of resentment without restoring trust or continuing an unsafe relationship.
 079 | Apologizing can acknowledge harm and accept responsibility.
 080 | Repairing trust often requires consistent behavior over time.
 081 | Progress can be evaluated against one's own changing circumstances.
 082 | Comparison with others can obscure individual constraints and goals.
-083 | Patience can help when outcomes depend on long processes.
-084 | Courage can mean acting thoughtfully despite uncertainty.
+083 | Patience can help when outcomes depend on long processes and cannot be rushed. It does not mean ignoring a problem that needs timely action.
+084 | Courage can mean acting thoughtfully despite uncertainty or fear. It is not the absence of fear, and it can include asking for help or refusing an unjust demand.
 085 | Prudence considers likely consequences before taking action.
 086 | Moderation seeks a workable balance rather than excess.
-087 | Curiosity encourages exploration without demanding immediate certainty.
+087 | Curiosity encourages exploration without demanding immediate certainty. Asking a sincere question can reveal assumptions and create room for learning.
 088 | Creativity can help people imagine new responses to old problems.
 089 | Art can express perspectives that are difficult to state directly.
 090 | Nature has inspired philosophical reflection across cultures.
-091 | Environmental ethics considers duties toward ecosystems and future people.
+091 | Environmental ethics considers duties toward ecosystems, other species, and future people. It asks how today's benefits and harms should be weighed across time.
 092 | Future generations cannot participate directly in today's decisions.
 093 | Responsibility can include the effects of ordinary daily choices.
 094 | Philosophy can connect abstract questions to everyday decisions.

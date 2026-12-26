@@ -1,30 +1,30 @@
-001 | A travel itinerary organizes destinations, dates, and activities.
-002 | Travelers should confirm entry requirements before an international trip.
+001 | A travel itinerary organizes destinations, dates, transport, and activities. A realistic plan leaves time for transfers, meals, rest, and unexpected delays instead of scheduling every hour.
+002 | Travelers should confirm entry requirements before an international trip using official government sources. Visa processing, passport validity, and health rules can take time and differ by nationality.
 003 | Passport validity rules differ between destination countries.
 004 | Some destinations require a visa before arrival.
-005 | Travel insurance can cover specified unexpected costs.
-006 | A booking confirmation records details of a reservation.
-007 | Flexible tickets may allow changes for an additional price.
+005 | Travel insurance can cover specified unexpected costs, but coverage depends on the policy's limits and exclusions. Travelers should check whether medical care, cancellations, and existing conditions are included.
+006 | A booking confirmation records the dates, names, price, and rules of a reservation. Checking these details soon after booking can reveal errors while there is time to correct them.
+007 | Flexible tickets may allow changes for an additional price or under specific conditions. Compare that flexibility with the chance and cost of changing plans.
 008 | A direct flight avoids changing aircraft between cities.
-009 | A layover is time spent between connecting flights.
-010 | Connection times should allow for airport size and immigration.
+009 | A layover is time spent between connecting flights. A connection can save money or open more routes, but adds another point where delays or missed flights can disrupt a trip.
+010 | Connection times should allow for airport size, terminal changes, security, and immigration. Separate tickets may offer less protection if an earlier flight is delayed.
 011 | Carry-on baggage stays with a traveler in the cabin.
 012 | Checked baggage travels in the aircraft hold.
 013 | Airline baggage limits vary by carrier and fare.
-014 | Keeping essential medication in carry-on luggage can be practical.
+014 | Keeping essential medication in its original packaging in carry-on luggage can help if checked bags are delayed. Travelers should also check destination rules for restricted medicines.
 015 | A boarding pass identifies a passenger's flight and seat.
 016 | Online check-in can reduce time spent at an airport counter.
 017 | Airport security procedures vary by country and airport.
 018 | Travelers should label bags with current contact information.
-019 | Rail passes can simplify repeated train travel in some regions.
+019 | Rail passes can simplify repeated train travel in some regions, especially when several eligible journeys are planned. Compare the pass price and reservation fees with buying individual tickets.
 020 | Seat reservations may be separate from a rail pass.
 021 | Regional trains often stop more frequently than express trains.
 022 | Overnight trains combine transport with sleeping accommodation.
-023 | Local transit can connect stations with neighborhoods.
+023 | Local transit can connect stations with neighborhoods and reduce the need for taxis. Check service hours and the walk from each stop to the final destination.
 024 | A transit card may work across several local routes.
 025 | Schedules can change on weekends or public holidays.
-026 | A walking map helps estimate distances between nearby attractions.
-027 | Travel time depends on traffic, transfers, and local conditions.
+026 | A map helps estimate distances between attractions, but straight-line distance can be misleading. Hills, pedestrian routes, and access restrictions affect actual walking time.
+027 | Travel time depends on traffic, transfers, queues, and local conditions. Adding a buffer is useful when an activity has a fixed start time.
 028 | An offline map can help when mobile service is unavailable.
 029 | Roaming charges depend on a mobile plan and destination.
 030 | A local SIM or eSIM can provide local data access.
@@ -38,29 +38,29 @@
 038 | A reusable water bottle can reduce single-use packaging.
 039 | Drinking water safety varies between destinations.
 040 | Travelers should follow local guidance about food and water.
-041 | A daily budget estimates expected trip expenses.
-042 | Currency exchange rates change over time.
+041 | A daily budget estimates lodging, meals, local transport, activities, and a reserve for surprises. Separating prepaid costs from day-to-day spending makes the remaining budget clearer.
+042 | Currency exchange rates change over time, so the home-currency cost of a purchase can differ from its displayed local price. Card providers and exchange booths may also add fees or margins.
 043 | Card acceptance varies between businesses and regions.
 044 | Some destinations rely heavily on cash for small purchases.
 045 | ATM fees can include charges from multiple institutions.
-046 | Keeping payment methods in separate places reduces inconvenience.
-047 | Receipts can help track spending during a trip.
+046 | Keeping payment methods in separate places reduces the chance of losing every way to pay at once. A backup card should be stored securely.
+047 | Receipts can help track spending and resolve disputed charges. Recording expenses in the local currency makes later conversion easier.
 048 | Tipping customs differ by country and service.
-049 | Local etiquette can shape greetings, dress, and photography.
-050 | Learning a few local phrases can make interactions easier.
+049 | Local etiquette can shape greetings, dress, and photography. Learning expectations before visiting helps avoid accidental disrespect.
+050 | Learning a few local phrases can make interactions easier and show courtesy. Simple greetings, thanks, and requests for help are often useful.
 051 | Public signs may use a different alphabet or writing system.
 052 | Translation apps can assist with menus and directions.
 053 | Asking permission is courteous before photographing people.
 054 | Religious sites may have specific visitor clothing requirements.
-055 | Museum opening days and hours can vary by season.
-056 | Advance tickets can reduce queues at popular attractions.
+055 | Museum opening days and hours can vary by season, holidays, or maintenance. Confirm current hours on the attraction's official site before traveling across town.
+056 | Advance tickets can reduce queues at popular attractions, but timed tickets constrain the schedule. Check refund rules if plans may change.
 057 | Some attractions release timed-entry tickets in advance.
-058 | A city pass may bundle transport and attraction admission.
-059 | Travelers should compare a pass with individual ticket prices.
+058 | A city pass may bundle transport and attraction admission for a fixed period. Its value depends on which included places a traveler actually plans to visit.
+059 | Compare a pass with individual ticket prices, likely transport use, and opening hours. A pass is not automatically cheaper if the itinerary is relaxed.
 060 | A guided tour can provide context about a destination.
 061 | Independent exploration allows visitors to adjust their schedule.
 062 | A neighborhood stay can offer a different view of a city.
-063 | Accommodation location affects transport time and cost.
+063 | Accommodation location affects transport time, fares, and the ease of returning at night. A cheaper room farther away may cost more in daily travel time and transit.
 064 | Check-in and checkout times vary between properties.
 065 | Reading recent guest reviews can reveal practical details.
 066 | A hostel may offer shared rooms and communal spaces.
@@ -68,24 +68,24 @@
 068 | Short-term rentals have rules that vary by city.
 069 | Saving reservation addresses helps with arrival navigation.
 070 | Travelers should know how to reach lodging after a late arrival.
-071 | Jet lag can follow rapid travel across time zones.
-072 | Adjusting sleep gradually may help prepare for a time change.
+071 | Jet lag can follow rapid travel across time zones because the body's internal clock is not immediately aligned with local time. Its effects vary by person and direction of travel.
+072 | Adjusting sleep gradually may help prepare for a time change. Daylight exposure, local meal times, hydration, and rest can also support adaptation.
 073 | Long journeys benefit from breaks to stretch and move.
-074 | Travel health advice depends on destination and personal circumstances.
+074 | Travel health advice depends on destination, trip activities, and personal circumstances. A qualified clinician or official travel-health service can give advice tailored to an individual.
 075 | Emergency contacts should be accessible while traveling.
 076 | Local emergency numbers differ between countries.
 077 | A copy of key documents can help with replacement procedures.
-078 | Travelers should use official sources for safety updates.
+078 | Travelers should use official sources for current safety updates because local conditions can change quickly. Recheck guidance close to departure and during longer trips.
 079 | Weather events can disrupt transport and outdoor activities.
-080 | A flexible itinerary can absorb unexpected delays.
-081 | Responsible travel respects local residents and cultural sites.
+080 | A flexible itinerary can absorb unexpected delays without forcing every later activity to be canceled. Keep essential reservations distinct from optional plans.
+081 | Responsible travel respects local residents, cultural sites, and local rules. Visitors can reduce harm by asking permission, following signs, and avoiding restricted areas.
 082 | Staying on marked paths can protect fragile landscapes.
 083 | Wildlife should be observed without feeding or disturbing it.
 084 | Refillable bottles can reduce plastic waste while traveling.
 085 | Public transport can reduce reliance on private vehicles.
 086 | Locally owned businesses can connect spending with local livelihoods.
-087 | Overtourism can strain infrastructure at popular destinations.
-088 | Visiting during quieter periods may ease pressure on attractions.
+087 | Overtourism can strain housing, transport, public spaces, and natural sites in popular destinations. The effects are usually felt by residents as well as visitors.
+088 | Visiting during quieter periods may ease pressure on attractions and make local services less crowded. Seasonal weather and opening hours still need to be considered.
 089 | National parks may require permits or timed reservations.
 090 | Trail conditions can change with weather and maintenance.
 091 | Travelers should check distance and elevation before a hike.
@@ -96,5 +96,5 @@
 096 | A travel journal can capture details missed in photographs.
 097 | Rest days can make a packed itinerary more manageable.
 098 | Leaving unscheduled time allows for spontaneous discoveries.
-099 | Reviewing transport and lodging details before departure reduces surprises.
+099 | Reviewing transport, lodging, entry rules, and arrival instructions before departure reduces avoidable surprises. Keep confirmations accessible offline in case internet access is limited.
 100 | Thoughtful planning balances preparation with room to adapt.

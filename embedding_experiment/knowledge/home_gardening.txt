@@ -1,25 +1,25 @@
 001 | A home garden can grow food, flowers, or both.
-002 | Plants need suitable light, water, air, and nutrients.
-003 | Sunlight requirements differ among plant species.
-004 | A sunny location often receives several hours of direct light.
+002 | Plants need suitable light, water, air, nutrients, and temperatures. A problem in any one of these conditions can limit growth even when the other conditions are favorable.
+003 | Sunlight requirements differ among plant species and varieties. Seed packets or local growing guides can indicate whether a plant prefers full sun, partial shade, or shade.
+004 | A sunny location often receives several hours of direct light, but the useful amount depends on the crop and climate. Observe the site through the day because buildings and trees cast changing shadows.
 005 | Leafy greens can tolerate less sun than many fruiting crops.
 006 | Observe a garden site across the day before planting.
-007 | Soil texture affects drainage and water retention.
-008 | Sandy soil drains quickly and may need more frequent watering.
-009 | Clay soil holds water but can become compacted.
-010 | Loam combines sand, silt, clay, and organic matter.
+007 | Soil texture affects drainage, air spaces, and water retention. These properties determine how easily roots can take up water and oxygen.
+008 | Sandy soil drains quickly and may need more frequent watering and organic matter. Water and dissolved nutrients can pass through it rapidly.
+009 | Clay soil holds water and nutrients but can become compacted or waterlogged. Adding organic matter and avoiding work while it is wet can improve its structure.
+010 | Loam combines sand, silt, clay, and organic matter. It often balances drainage with water retention, although its quality still depends on structure and nutrients.
 011 | Soil structure describes how soil particles form aggregates.
-012 | Compost adds organic matter to garden soil.
-013 | Mature compost is dark and has an earthy smell.
-014 | Composting turns many plant scraps into a soil amendment.
+012 | Compost adds organic matter to garden soil, helping improve structure and water handling. It supplies some nutrients, but its nutrient content is variable.
+013 | Mature compost is usually dark and earthy-smelling, with few recognizable original scraps. Immature compost can temporarily compete with plants for nutrients.
+014 | Composting turns many plant scraps into a soil amendment through microbial decomposition. A balanced mix of moist greens and dry browns helps the process.
 015 | Meat and dairy are usually excluded from simple backyard compost.
 016 | A compost pile needs moisture and air to decompose well.
 017 | Turning compost introduces oxygen into the pile.
 018 | Mulch covers soil and can reduce water loss.
 019 | Organic mulches include straw, leaves, and wood chips.
 020 | Mulch should not be piled tightly against plant stems.
-021 | A container garden can work where ground space is limited.
-022 | Containers need drainage holes to prevent waterlogging.
+021 | A container garden can work where ground space is limited or soil is poor. Container plants need more frequent attention because their small soil volume dries and warms quickly.
+022 | Containers need drainage holes so excess water can leave. Without drainage, roots can remain oxygen-starved and begin to rot.
 023 | Potting mix is designed for container growing.
 024 | Garden soil can become dense when used in a small pot.
 025 | Container size should match the mature plant's roots.
@@ -28,58 +28,58 @@
 028 | Raised beds dry out differently from in-ground gardens.
 029 | Garden beds should be reachable without stepping on growing soil.
 030 | Compacted soil can restrict roots and reduce air spaces.
-031 | Seeds have different depths and spacing requirements.
-032 | Seed packets often provide germination and planting guidance.
-033 | Seedlings need gradual exposure before moving outdoors.
-034 | Hardening off helps young plants adjust to outdoor conditions.
+031 | Seeds have different depth, spacing, and temperature requirements. Planting too deeply can prevent a seedling from reaching the surface.
+032 | Seed packets often provide germination and planting guidance for a particular variety. Following the recommended depth and season gives seeds a better start.
+033 | Seedlings raised indoors need gradual exposure before moving outdoors because indoor light and wind differ from outdoor conditions.
+034 | Hardening off means gradually exposing young plants to outdoor sun, wind, and temperature changes over several days. This reduces transplant shock.
 035 | Transplanting on a cloudy day can reduce water stress.
-036 | Plant spacing affects airflow and access to sunlight.
-037 | Crowded plants may compete for water and nutrients.
-038 | Crop rotation changes where plant families grow each season.
-039 | Rotation can help manage some pests and soil problems.
+036 | Plant spacing affects airflow, root room, and access to sunlight. Follow mature spacing guidance rather than judging only by the size of seedlings.
+037 | Crowded plants may compete for water, nutrients, and light. Dense foliage can also stay wet longer and create favorable conditions for some diseases.
+038 | Crop rotation changes where plant families grow each season. Moving related crops can prevent the same pests and diseases from building up in one bed.
+039 | Rotation can help manage some pests and soil problems, but it does not replace sanitation or suitable plant care. The benefit depends on which crops and pests are involved.
 040 | Companion planting groups plants for practical garden goals.
-041 | A planting calendar depends on local climate and frost dates.
+041 | A planting calendar depends on local climate, frost dates, and crop variety. A calendar from a different region may recommend planting at the wrong time.
 042 | Cool-season crops can grow during milder temperatures.
 043 | Warm-season crops need warmer soil and air to thrive.
-044 | A late frost can damage tender seedlings.
+044 | A late frost can damage tender seedlings because ice and cold injure plant tissues. Protect sensitive plants or wait until local frost risk has passed.
 045 | Local extension services can provide region-specific planting advice.
-046 | Water plants near the soil rather than wetting every leaf.
-047 | Deep watering can encourage roots to grow downward.
-048 | Frequent shallow watering can leave deeper soil dry.
-049 | Watering needs depend on weather, soil, and plant size.
-050 | Checking soil moisture helps avoid watering by habit alone.
+046 | Watering near the soil directs moisture toward roots and keeps foliage drier. Drier leaves can reduce conditions favorable to some fungal diseases.
+047 | Deep watering can wet a larger root zone and encourage roots to explore deeper soil. Water slowly enough for the soil to absorb it rather than letting it run off.
+048 | Frequent shallow watering can leave deeper soil dry and encourage shallow roots. The right depth and frequency depend on the plant and soil.
+049 | Watering needs depend on weather, soil, plant size, and growth stage. Hot, windy weather and small containers often increase how quickly soil dries.
+050 | Checking soil moisture below the surface helps avoid watering by habit alone. A dry surface does not always mean the root zone is dry.
 051 | Early watering gives leaves time to dry during the day.
 052 | Drip irrigation delivers water close to plant roots.
 053 | A soaker hose can water a garden bed gradually.
 054 | Rain barrels collect roof runoff where local rules allow.
-055 | Overwatering can deprive roots of oxygen.
-056 | Wilting may result from either too little or too much water.
-057 | Yellow leaves can have several possible causes.
-058 | Plant symptoms should be considered alongside growing conditions.
-059 | Nitrogen supports leafy growth in many garden plants.
-060 | Phosphorus and potassium also support plant functions.
-061 | Soil tests can estimate nutrient levels and soil pH.
-062 | Soil pH affects how readily plants access nutrients.
-063 | Fertilizer labels list nutrient proportions.
-064 | Applying more fertilizer than recommended can harm plants.
+055 | Overwatering can fill soil air spaces with water and deprive roots of oxygen. Poor drainage can make this problem persist even if watering is infrequent.
+056 | Wilting may result from too little water, damaged roots, heat, or too much water. Check soil moisture and drainage before deciding to add more water.
+057 | Yellow leaves can result from older leaves naturally aging, excess water, drought, nutrient shortage, pests, or disease. The location and timing of yellowing help narrow the cause.
+058 | Plant symptoms should be considered alongside recent weather, watering, soil condition, and affected leaves. One symptom alone rarely identifies a definite cause.
+059 | Nitrogen supports leafy growth in many garden plants. A shortage can cause older leaves to pale, but excess nitrogen can produce lush foliage with fewer flowers or fruits.
+060 | Phosphorus and potassium support plant functions such as root development and water regulation. A plant should not receive extra fertilizer without evidence of a need.
+061 | Soil tests can estimate nutrient levels and soil pH. Testing is more reliable than diagnosing soil from a leaf color alone.
+062 | Soil pH affects how readily plants access nutrients. A nutrient may be present but less available when pH is outside a plant's preferred range.
+063 | Fertilizer labels list nutrient proportions and application directions. Different plants and products require different rates.
+064 | Applying more fertilizer than recommended can burn roots, harm plants, or pollute runoff. Follow the label and consider soil test results.
 065 | Slow-release fertilizers provide nutrients over a longer period.
 066 | Legumes can work with soil bacteria to fix nitrogen.
 067 | Beans and peas are common garden legumes.
-068 | Pollinators move pollen between flowers.
-069 | Bees are important pollinators for many crops.
+068 | Pollinators move pollen between flowers, enabling fertilization in many plants. Some crops produce poorly when their flowers are not pollinated.
+069 | Bees are important pollinators for many crops. Providing a succession of flowers can offer them food across more of the growing season.
 070 | Flowers can provide nectar and pollen for beneficial insects.
 071 | A diversity of blooms can support pollinators across seasons.
 072 | Some crops need pollination to produce fruit.
 073 | Tomatoes can self-pollinate but benefit from flower movement.
 074 | Hand pollination can help in some protected growing spaces.
-075 | Aphids feed on plant sap and can cluster on new growth.
-076 | Lady beetles eat aphids and other small insects.
-077 | Pest identification helps avoid unnecessary treatments.
+075 | Aphids feed on plant sap and can cluster on tender new growth. Small populations may be controlled by predators or removed with a gentle stream of water.
+076 | Lady beetles eat aphids and other small insects, so they can be beneficial garden visitors. Avoid broad pesticide use that may kill helpful insects too.
+077 | Pest identification helps avoid unnecessary treatments because different insects cause different symptoms. Some insects on a plant are harmless or beneficial.
 078 | Physical barriers can protect plants from some insects.
 079 | Row covers can exclude pests while allowing light and water.
-080 | Removing diseased leaves can reduce spread in some cases.
-081 | Good airflow can reduce some fungal disease pressures.
-082 | Wet foliage and crowded plants can favor certain diseases.
+080 | Removing diseased leaves can reduce spread in some cases, especially when affected material is discarded rather than composted. Identify the problem first because not every spot is infectious.
+081 | Good airflow helps leaves dry and can reduce some fungal disease pressures. Proper spacing and pruning can improve airflow around susceptible plants.
+082 | Wet foliage and crowded plants can favor certain diseases, especially when leaves stay damp for long periods. Watering near the soil and spacing plants can help.
 083 | Garden tools should be cleaned after handling diseased plants.
 084 | Harvest timing affects flavor and storage quality.
 085 | Leafy greens can often be harvested more than once.
