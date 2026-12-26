@@ -1,0 +1,100 @@
+001 | Philosophy asks careful questions about knowledge, values, and reality.
+002 | Ethics examines ideas about right action and good character.
+003 | Virtue ethics emphasizes habits and qualities of character.
+004 | Aristotle described flourishing as a central human aim.
+005 | Practical wisdom helps apply principles to particular situations.
+006 | Stoicism distinguishes what people control from what they do not.
+007 | Stoic practice encourages attention to judgments and choices.
+008 | Epictetus wrote about responding thoughtfully to external events.
+009 | Marcus Aurelius recorded reflections on duty and impermanence.
+010 | Stoicism does not require indifference to other people's wellbeing.
+011 | Existentialist thinkers explore freedom, responsibility, and meaning.
+012 | Existentialism often treats choice as a source of responsibility.
+013 | Simone de Beauvoir examined freedom within social conditions.
+014 | Jean-Paul Sartre wrote about commitment and human choice.
+015 | Absurdism considers the tension between seeking meaning and uncertainty.
+016 | Albert Camus explored the absurd in essays and fiction.
+017 | Humanism emphasizes human dignity and capacities.
+018 | Secular humanism grounds ethics without requiring religious belief.
+019 | Religious traditions offer diverse accounts of purpose and conduct.
+020 | Philosophical traditions differ within as well as across cultures.
+021 | Confucian thought emphasizes relationships, learning, and social responsibility.
+022 | Ren can refer to humaneness or benevolence in Confucian ethics.
+023 | Li concerns appropriate conduct and social ritual in Confucian thought.
+024 | Daoist writings value harmony with the Dao.
+025 | Wu wei is often described as non-forcing or effortless action.
+026 | Buddhist philosophy examines suffering, impermanence, and attachment.
+027 | Mindfulness can involve attending carefully to present experience.
+028 | The concept of the self is debated across philosophical schools.
+029 | Utilitarian ethics evaluates actions by their consequences.
+030 | Consequentialist theories assess outcomes when judging choices.
+031 | Deontological ethics emphasizes duties and moral rules.
+032 | Immanuel Kant argued that people should be treated as ends.
+033 | Moral dilemmas can involve competing duties or values.
+034 | Ethical reflection benefits from considering affected people.
+035 | Empathy can help people understand another person's perspective.
+036 | Empathy alone may not resolve a difficult moral question.
+037 | Fairness concerns how benefits and burdens are distributed.
+038 | Justice can refer to fair procedures and fair outcomes.
+039 | Consent respects a person's ability to make informed choices.
+040 | Honesty supports trust but can require thoughtful communication.
+041 | Intellectual humility recognizes the limits of one's knowledge.
+042 | Changing one's mind can be a sign of learning.
+043 | Critical thinking examines reasons, evidence, and assumptions.
+044 | A belief should be open to revision when evidence changes.
+045 | Confirmation bias favors information that supports existing beliefs.
+046 | Asking what would change one's mind can test a conviction.
+047 | A strong argument connects reasons to a clear conclusion.
+048 | A charitable interpretation considers the strongest version of an argument.
+049 | Listening carefully can reveal what another person actually means.
+050 | Disagreement need not prevent respectful conversation.
+051 | Meaning can come from relationships, work, creativity, or service.
+052 | People can hold different reasonable accounts of a meaningful life.
+053 | Purpose can change as a person's circumstances change.
+054 | Reflecting on values can clarify personal priorities.
+055 | Values are broad principles that guide choices.
+056 | Goals turn some values into concrete plans.
+057 | Habits make repeated actions easier to perform.
+058 | Small routines can support long-term commitments.
+059 | A failure can provide information for a future attempt.
+060 | Self-compassion can help people respond constructively to setbacks.
+061 | Resilience is shaped by skills, relationships, and circumstances.
+062 | Asking for help can be a practical form of agency.
+063 | Rest can support attention and sustained effort.
+064 | Attention is limited and can be directed intentionally.
+065 | Time is finite, making priorities consequential.
+066 | Mortality has led many traditions to reflect on life's priorities.
+067 | Gratitude involves noticing benefits and sources of support.
+068 | Gratitude does not require denying hardship.
+069 | Happiness can mean pleasure, satisfaction, or flourishing.
+070 | These meanings of happiness are not interchangeable.
+071 | Pleasure is temporary, while some forms of fulfillment last longer.
+072 | Friendship can involve mutual care and honest support.
+073 | Community can provide belonging and shared responsibility.
+074 | Solitude can create room for reflection.
+075 | A balance between solitude and connection differs among people.
+076 | Generosity can express care through time, attention, or resources.
+077 | Boundaries can help people protect their needs and commitments.
+078 | Forgiveness and reconciliation are related but distinct choices.
+079 | Apologizing can acknowledge harm and accept responsibility.
+080 | Repairing trust often requires consistent behavior over time.
+081 | Progress can be evaluated against one's own changing circumstances.
+082 | Comparison with others can obscure individual constraints and goals.
+083 | Patience can help when outcomes depend on long processes.
+084 | Courage can mean acting thoughtfully despite uncertainty.
+085 | Prudence considers likely consequences before taking action.
+086 | Moderation seeks a workable balance rather than excess.
+087 | Curiosity encourages exploration without demanding immediate certainty.
+088 | Creativity can help people imagine new responses to old problems.
+089 | Art can express perspectives that are difficult to state directly.
+090 | Nature has inspired philosophical reflection across cultures.
+091 | Environmental ethics considers duties toward ecosystems and future people.
+092 | Future generations cannot participate directly in today's decisions.
+093 | Responsibility can include the effects of ordinary daily choices.
+094 | Philosophy can connect abstract questions to everyday decisions.
+095 | Journaling can help make assumptions and patterns more visible.
+096 | Dialogue can refine ideas through questions and counterexamples.
+097 | No single philosophical school answers every practical question.
+098 | A useful worldview can remain open to thoughtful criticism.
+099 | Reflection is most valuable when it informs how people live.
+100 | A considered life combines examination with action and care.

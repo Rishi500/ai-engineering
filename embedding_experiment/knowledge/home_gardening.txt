@@ -1,0 +1,100 @@
+001 | A home garden can grow food, flowers, or both.
+002 | Plants need suitable light, water, air, and nutrients.
+003 | Sunlight requirements differ among plant species.
+004 | A sunny location often receives several hours of direct light.
+005 | Leafy greens can tolerate less sun than many fruiting crops.
+006 | Observe a garden site across the day before planting.
+007 | Soil texture affects drainage and water retention.
+008 | Sandy soil drains quickly and may need more frequent watering.
+009 | Clay soil holds water but can become compacted.
+010 | Loam combines sand, silt, clay, and organic matter.
+011 | Soil structure describes how soil particles form aggregates.
+012 | Compost adds organic matter to garden soil.
+013 | Mature compost is dark and has an earthy smell.
+014 | Composting turns many plant scraps into a soil amendment.
+015 | Meat and dairy are usually excluded from simple backyard compost.
+016 | A compost pile needs moisture and air to decompose well.
+017 | Turning compost introduces oxygen into the pile.
+018 | Mulch covers soil and can reduce water loss.
+019 | Organic mulches include straw, leaves, and wood chips.
+020 | Mulch should not be piled tightly against plant stems.
+021 | A container garden can work where ground space is limited.
+022 | Containers need drainage holes to prevent waterlogging.
+023 | Potting mix is designed for container growing.
+024 | Garden soil can become dense when used in a small pot.
+025 | Container size should match the mature plant's roots.
+026 | Larger containers generally dry out more slowly.
+027 | Raised beds can improve access and soil control.
+028 | Raised beds dry out differently from in-ground gardens.
+029 | Garden beds should be reachable without stepping on growing soil.
+030 | Compacted soil can restrict roots and reduce air spaces.
+031 | Seeds have different depths and spacing requirements.
+032 | Seed packets often provide germination and planting guidance.
+033 | Seedlings need gradual exposure before moving outdoors.
+034 | Hardening off helps young plants adjust to outdoor conditions.
+035 | Transplanting on a cloudy day can reduce water stress.
+036 | Plant spacing affects airflow and access to sunlight.
+037 | Crowded plants may compete for water and nutrients.
+038 | Crop rotation changes where plant families grow each season.
+039 | Rotation can help manage some pests and soil problems.
+040 | Companion planting groups plants for practical garden goals.
+041 | A planting calendar depends on local climate and frost dates.
+042 | Cool-season crops can grow during milder temperatures.
+043 | Warm-season crops need warmer soil and air to thrive.
+044 | A late frost can damage tender seedlings.
+045 | Local extension services can provide region-specific planting advice.
+046 | Water plants near the soil rather than wetting every leaf.
+047 | Deep watering can encourage roots to grow downward.
+048 | Frequent shallow watering can leave deeper soil dry.
+049 | Watering needs depend on weather, soil, and plant size.
+050 | Checking soil moisture helps avoid watering by habit alone.
+051 | Early watering gives leaves time to dry during the day.
+052 | Drip irrigation delivers water close to plant roots.
+053 | A soaker hose can water a garden bed gradually.
+054 | Rain barrels collect roof runoff where local rules allow.
+055 | Overwatering can deprive roots of oxygen.
+056 | Wilting may result from either too little or too much water.
+057 | Yellow leaves can have several possible causes.
+058 | Plant symptoms should be considered alongside growing conditions.
+059 | Nitrogen supports leafy growth in many garden plants.
+060 | Phosphorus and potassium also support plant functions.
+061 | Soil tests can estimate nutrient levels and soil pH.
+062 | Soil pH affects how readily plants access nutrients.
+063 | Fertilizer labels list nutrient proportions.
+064 | Applying more fertilizer than recommended can harm plants.
+065 | Slow-release fertilizers provide nutrients over a longer period.
+066 | Legumes can work with soil bacteria to fix nitrogen.
+067 | Beans and peas are common garden legumes.
+068 | Pollinators move pollen between flowers.
+069 | Bees are important pollinators for many crops.
+070 | Flowers can provide nectar and pollen for beneficial insects.
+071 | A diversity of blooms can support pollinators across seasons.
+072 | Some crops need pollination to produce fruit.
+073 | Tomatoes can self-pollinate but benefit from flower movement.
+074 | Hand pollination can help in some protected growing spaces.
+075 | Aphids feed on plant sap and can cluster on new growth.
+076 | Lady beetles eat aphids and other small insects.
+077 | Pest identification helps avoid unnecessary treatments.
+078 | Physical barriers can protect plants from some insects.
+079 | Row covers can exclude pests while allowing light and water.
+080 | Removing diseased leaves can reduce spread in some cases.
+081 | Good airflow can reduce some fungal disease pressures.
+082 | Wet foliage and crowded plants can favor certain diseases.
+083 | Garden tools should be cleaned after handling diseased plants.
+084 | Harvest timing affects flavor and storage quality.
+085 | Leafy greens can often be harvested more than once.
+086 | Many herbs produce new growth after careful trimming.
+087 | Ripe tomatoes usually detach more easily from the vine.
+088 | Harvesting regularly can encourage continued production.
+089 | A clean basket protects harvested produce from soil.
+090 | Washing produce before storage can affect how long it keeps.
+091 | Some vegetables store best in cool, humid conditions.
+092 | Many herbs can be dried for later use.
+093 | Saving seeds requires attention to plant variety and pollination.
+094 | Heirloom varieties can be saved true to type under suitable conditions.
+095 | Hybrid seeds may not produce offspring like the parent plant.
+096 | Garden notes can record varieties, dates, and results.
+097 | A small garden can begin with only a few easy plants.
+098 | Growing locally suitable plants can reduce maintenance.
+099 | Gardening builds observation through repeated seasonal care.
+100 | Healthy gardens depend on matching plants to local conditions.

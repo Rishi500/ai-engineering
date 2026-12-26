@@ -1,0 +1,100 @@
+001 | A budget compares expected income with planned spending.
+002 | Tracking expenses can reveal where money is being used.
+003 | Fixed expenses tend to stay similar from month to month.
+004 | Variable expenses can change with usage or circumstances.
+005 | A savings goal gives a purpose to setting money aside.
+006 | An emergency fund is reserved for unexpected essential costs.
+007 | Emergency fund needs depend on income stability and obligations.
+008 | Automatic transfers can make regular saving more consistent.
+009 | A checking account supports everyday deposits and payments.
+010 | A savings account is designed to hold money for later use.
+011 | Account fees can reduce the balance over time.
+012 | Comparing account terms helps identify restrictions and charges.
+013 | Compound interest applies interest to prior interest as well.
+014 | The effect of compounding depends on rate and time.
+015 | Inflation is a general rise in prices over time.
+016 | Inflation reduces the purchasing power of unchanged cash.
+017 | Real return accounts for inflation when comparing investment growth.
+018 | A debt is money owed to another party.
+019 | Principal is the amount originally borrowed.
+020 | Interest is the cost charged for borrowing money.
+021 | Loan payments may include principal, interest, and fees.
+022 | A fixed interest rate stays unchanged for an agreed period.
+023 | A variable rate can change with a benchmark or contract.
+024 | Credit cards let users borrow against a revolving credit limit.
+025 | Paying a statement balance in full can avoid purchase interest.
+026 | Missing a payment may lead to fees and credit consequences.
+027 | A credit report records selected borrowing and repayment information.
+028 | A credit score summarizes information from a credit report.
+029 | Credit scoring methods differ between countries and providers.
+030 | Checking a credit report can help spot inaccurate information.
+031 | A secured loan is backed by specified collateral.
+032 | An unsecured loan does not use a specific asset as collateral.
+033 | A mortgage is a loan commonly used to buy property.
+034 | Mortgage payments may include taxes or insurance through escrow.
+035 | Loan amortization describes how payments reduce a balance over time.
+036 | Paying extra principal can change total interest and loan duration.
+037 | Early repayment rules vary by loan agreement.
+038 | Refinancing replaces an existing loan with a new one.
+039 | Refinancing costs should be compared with potential savings.
+040 | A debt repayment plan prioritizes balances and payment amounts.
+041 | The avalanche method targets the highest interest rate first.
+042 | The snowball method targets the smallest balance first.
+043 | Both repayment approaches require keeping up minimum payments.
+044 | Investment returns are uncertain and can be negative.
+045 | Risk describes the possibility of loss or variable outcomes.
+046 | Diversification spreads investments across different exposures.
+047 | Diversification cannot eliminate every investment risk.
+048 | A stock represents partial ownership in a company.
+049 | A bond represents a loan to an issuer.
+050 | A bond issuer promises payments under stated terms.
+051 | A mutual fund pools money from multiple investors.
+052 | An exchange-traded fund trades on an exchange during market hours.
+053 | Funds can track an index or follow an active strategy.
+054 | Expense ratios describe some ongoing fund operating costs.
+055 | Fees reduce the amount of an investment's net return.
+056 | Asset allocation divides a portfolio among investment categories.
+057 | Investment time horizon is the period before money is needed.
+058 | Liquidity describes how easily an asset can become cash.
+059 | Retirement accounts can offer tax rules set by local law.
+060 | Employer retirement plans may include matching contributions.
+061 | Tax treatment depends on account type and jurisdiction.
+062 | Contribution limits can change under local regulations.
+063 | A pension can provide income after a person retires.
+064 | Insurance transfers specified financial risks under a policy.
+065 | Premiums are payments made to keep insurance coverage active.
+066 | A deductible is an amount paid before some coverage applies.
+067 | Policy exclusions describe events that are not covered.
+068 | Life insurance can provide a benefit to named beneficiaries.
+069 | Health insurance helps pay eligible medical expenses.
+070 | Property insurance can cover specified damage or loss.
+071 | Tax records support accurate reporting of income and deductions.
+072 | Tax deadlines differ by country and type of filing.
+073 | A tax deduction can reduce income subject to tax.
+074 | A tax credit can reduce tax owed under applicable rules.
+075 | Taxable income is determined using jurisdiction-specific rules.
+076 | Keeping receipts can support certain expense records.
+077 | Net worth is assets minus liabilities.
+078 | Assets include resources with economic value.
+079 | Liabilities include debts and other financial obligations.
+080 | A balance sheet summarizes assets, liabilities, and net worth.
+081 | Cash flow compares money entering and leaving over a period.
+082 | Positive cash flow means inflows exceed outflows for that period.
+083 | A sinking fund saves gradually for a planned future expense.
+084 | Irregular expenses can be included in an annual budget.
+085 | A financial goal can be short-term, medium-term, or long-term.
+086 | Major purchases can be evaluated against other priorities.
+087 | Opportunity cost is the value of the next-best alternative.
+088 | A financial plan should reflect personal circumstances and goals.
+089 | Fraudsters may impersonate banks or government agencies.
+090 | Strong unique passwords help protect financial accounts.
+091 | Multi-factor authentication adds another account verification step.
+092 | Reviewing transactions can help identify unauthorized activity.
+093 | Financial products should be understood before an agreement is signed.
+094 | Comparing annual percentage rates can help compare borrowing costs.
+095 | Promotional rates may expire under specified conditions.
+096 | Early withdrawal penalties can apply to some savings products.
+097 | A financial adviser may have different duties and compensation models.
+098 | Investment decisions should account for personal risk tolerance.
+099 | Financial rules and protections vary by jurisdiction.
+100 | Financial literacy helps people evaluate choices and tradeoffs.

@@ -1,0 +1,100 @@
+001 | Software engineering applies disciplined methods to building software.
+002 | Requirements describe what a system should do and its constraints.
+003 | Functional requirements specify behaviors or services.
+004 | Nonfunctional requirements describe qualities such as reliability.
+005 | Stakeholders help clarify the problems a product should solve.
+006 | User stories describe a capability from a user's perspective.
+007 | Acceptance criteria make completion conditions more testable.
+008 | A product backlog prioritizes proposed work.
+009 | Small, reviewable tasks are easier to estimate and validate.
+010 | Technical debt is the future cost of expedient design choices.
+011 | A software architecture describes major components and interactions.
+012 | Modularity separates a system into parts with defined responsibilities.
+013 | High cohesion keeps related responsibilities together.
+014 | Low coupling limits dependencies between components.
+015 | An interface defines how software components communicate.
+016 | Encapsulation hides internal details behind a public contract.
+017 | Abstraction exposes essential behavior while hiding implementation detail.
+018 | A monolith packages many capabilities into one deployable application.
+019 | Microservices divide an application into independently deployable services.
+020 | Distributed systems require attention to network failures and latency.
+021 | An API defines rules for software-to-software interaction.
+022 | REST APIs commonly expose resources through HTTP methods.
+023 | GraphQL lets clients request selected fields from a graph.
+024 | API versioning can help manage incompatible contract changes.
+025 | Input validation checks data before application logic uses it.
+026 | Clear error messages help clients recover from failed requests.
+027 | Idempotent operations can be repeated without changing the outcome.
+028 | Pagination limits the amount of data returned in one response.
+029 | Authentication verifies the identity of a user or service.
+030 | Authorization determines which actions an identity may perform.
+031 | Least privilege grants only the permissions needed for a task.
+032 | Secrets should be kept out of source code and logs.
+033 | Encryption protects data while it is stored or transmitted.
+034 | Secure defaults reduce risk when systems are first configured.
+035 | Dependency updates can include fixes and compatibility changes.
+036 | A package manager resolves and installs project dependencies.
+037 | A lockfile records exact dependency versions for repeatable installs.
+038 | Version control records the history of source code changes.
+039 | Git branches allow work to proceed independently before integration.
+040 | A commit should describe a coherent change.
+041 | Code review can catch defects and share technical knowledge.
+042 | Continuous integration runs automated checks on proposed changes.
+043 | Continuous delivery automates preparing software for release.
+044 | A build converts source code into a runnable artifact.
+045 | Reproducible builds produce consistent outputs from the same inputs.
+046 | Configuration separates environment-specific settings from application code.
+047 | A deployment moves a software version into an environment.
+048 | Rollbacks restore a previously deployed version after a failure.
+049 | Feature flags can enable functionality gradually.
+050 | Observability uses logs, metrics, and traces to inspect systems.
+051 | Logs record events that occur while software runs.
+052 | Metrics summarize numeric measurements over time.
+053 | Traces show how a request moves through distributed components.
+054 | An alert should identify an actionable operational condition.
+055 | A service-level objective states a target for service reliability.
+056 | Latency measures the time taken to complete an operation.
+057 | Throughput measures completed work over a period of time.
+058 | Capacity planning estimates resources needed for expected demand.
+059 | Caching stores reusable results to reduce repeated work.
+060 | Cache invalidation determines when stored results become stale.
+061 | A database schema defines tables, fields, and relationships.
+062 | A primary key uniquely identifies a database record.
+063 | An index can speed up selected database queries.
+064 | Transactions group database operations into a logical unit.
+065 | Backups help restore data after loss or corruption.
+066 | Database migrations evolve schemas in controlled steps.
+067 | Normalization reduces unnecessary duplication in relational data.
+068 | Denormalization can trade storage for simpler or faster reads.
+069 | A test checks whether software behavior matches expectations.
+070 | Unit tests focus on small pieces of isolated behavior.
+071 | Integration tests check interactions between components.
+072 | End-to-end tests exercise complete user workflows.
+073 | A regression test protects behavior that previously worked.
+074 | Test data should make the expected result clear.
+075 | Mock objects can replace dependencies in focused tests.
+076 | Code coverage measures which code ran during tests.
+077 | High coverage alone does not guarantee useful tests.
+078 | Static analysis examines code without running the application.
+079 | A type checker detects some invalid value usage before execution.
+080 | Linters enforce style rules and identify suspicious patterns.
+081 | Refactoring changes internal structure while preserving external behavior.
+082 | Readable names make code easier to understand and maintain.
+083 | Small functions can make responsibilities easier to test.
+084 | Comments are most useful when they explain non-obvious reasoning.
+085 | Documentation describes setup, behavior, and operational procedures.
+086 | Semantic versioning communicates the scale of public API changes.
+087 | Backward compatibility lets existing clients continue to work.
+088 | A deprecation period gives users time to migrate.
+089 | Accessibility helps people with different abilities use software.
+090 | Internationalization prepares software for different languages and regions.
+091 | Localization adapts text, formats, and conventions for a locale.
+092 | Responsive layouts adapt interfaces to different screen sizes.
+093 | User research helps teams understand real usage needs.
+094 | Usability testing observes people attempting representative tasks.
+095 | Performance profiling identifies where an application spends resources.
+096 | Optimization should be guided by measured bottlenecks.
+097 | Graceful degradation preserves essential functions during partial failure.
+098 | Incident reviews can identify improvements without assigning blame.
+099 | Maintenance includes correcting defects and adapting to change.
+100 | Good engineering balances user needs, quality, cost, and time.
