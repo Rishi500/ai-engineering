@@ -1,6 +1,6 @@
 from openai import OpenAI
 from dotenv import load_dotenv
-from tools import get_date_time
+from tool_manager import prepare_model_turn
 import os
 
 load_dotenv()
@@ -29,13 +29,7 @@ while True:
     if not question:
         continue
 
-    messages.append({"role": "user", "content": question})
-
-    if "time" in question.lower():
-        print("🔧 Calling get_date_time tool...")
-        result = f"The current date and time is {get_date_time()}."
-        messages.append({"role": "assistant", "content": result})
-        print(f"\n✨ Answer:\n{result}\n")
+    if not prepare_model_turn(question, messages):
         continue
 
     response = client.chat.completions.create(
