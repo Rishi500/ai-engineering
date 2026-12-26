@@ -12,6 +12,7 @@ KNOWLEDGE_DIR = EXPERIMENT_DIR / "knowledge"
 EMBEDDINGS_PATH = EXPERIMENT_DIR / "embeddings.json"
 MODEL = "nomic-embed-text"
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
+MIN_MATCH_SCORE = 0.2
 
 def embed_texts(texts: Sequence[str]) -> List[List[float]]:
     request = Request(
@@ -110,10 +111,16 @@ def main() -> None:
             continue
 
         filename, similarity = find_matching_file(question, embeddings_by_filename)
-        print(
-            f"\n📄 This question is closest to {filename} "
-            f"(similarity: {similarity:.4f}).\n"
-        )
+        if similarity < MIN_MATCH_SCORE:
+            print(
+                "\n🤔 I couldn't find a probable match for that question "
+                f"(best similarity: {similarity:.4f}).\n"
+            )
+        else:
+            print(
+                f"\n📄 This question is closest to {filename} "
+                f"(similarity: {similarity:.4f}).\n"
+            )
 
 
 if __name__ == "__main__":
