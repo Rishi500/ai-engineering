@@ -10,7 +10,13 @@ model = os.getenv("MODEL")
 print(f"🤖 Chatting with {model}. Type your question below.")
 print("Ask another question after each answer, or type 'exit' to quit.\n")
 
-messages = []
+system_prompt = input("🛠️ System prompt (leave blank for default): ").strip()
+if not system_prompt:
+    system_prompt = "You are a helpful assistant."
+
+print(f"\nSystem prompt set: {system_prompt}\n")
+
+messages = [{"role": "system", "content": system_prompt}]
 
 while True:
     question = input("💬 Q: ").strip()
