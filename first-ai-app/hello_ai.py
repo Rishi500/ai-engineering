@@ -1,5 +1,6 @@
 from openai import OpenAI
 from dotenv import load_dotenv
+from tools import get_date_time
 import os
 
 load_dotenv()
@@ -29,6 +30,14 @@ while True:
         continue
 
     messages.append({"role": "user", "content": question})
+
+    if "time" in question.lower():
+        print("🔧 Calling get_date_time tool...")
+        result = f"The current date and time is {get_date_time()}."
+        messages.append({"role": "assistant", "content": result})
+        print(f"\n✨ Answer:\n{result}\n")
+        continue
+
     response = client.chat.completions.create(
         model=model,
         messages=messages
