@@ -32,6 +32,7 @@ system_prompt += (
 
 print("\nSystem prompt set.")
 messages = [{"role": "system", "content": system_prompt}]
+conversation_history = []
 
 while True:
     question = input("💬 Q: ").strip()
@@ -42,6 +43,12 @@ while True:
 
     if not question:
         continue
+
+    recent_history = conversation_history[-5:]
+    history_context = "\n".join(
+        f"User: {past_question}\nAssistant: {past_answer}"
+        for past_question, past_answer in recent_history
+    )
 
     tool_name = plan_tool(client, model, question)
     if tool_name == "none":
@@ -59,7 +66,11 @@ while True:
         {
             "role": "user",
             "content": (
-                f"User asked: {question}\n"
+                "Use the recent conversation context when answering questions "
+                "about earlier turns. Do not claim you cannot access context "
+                "that is included here.\n\n"
+                f"Recent conversation:\n{history_context or '(none)'}\n\n"
+                f"Current user question: {question}\n"
                 f"Tool used: {used_tool}\n"
                 f"Tool returned: {tool_result}\n\n"
                 "Answer in one concise, natural sentence, using the tool result "
@@ -72,4 +83,5 @@ while True:
     response = client.chat.completions.create(model=model, messages=messages)
     result = response.choices[0].message.content or "(No response returned.)"
     messages.append({"role": "assistant", "content": result})
+    conversation_history.append((question, result))
     print(f"\n✨ Answer from {model}:\n{result}\n")
