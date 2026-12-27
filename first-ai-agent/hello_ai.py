@@ -45,7 +45,7 @@ while True:
 
     tool_name = plan_tool(client, model, question)
     try:
-        used_tool, tool_result = execute_tool(tool_name, question)
+        used_tool, tool_result = execute_tool(tool_name, question, client, model)
     except (OSError, UnicodeError, ValueError) as error:
         print(f"Could not complete the planned tool call: {error}\n")
         continue

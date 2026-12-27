@@ -1,6 +1,7 @@
 from pathlib import Path
 from typing import Optional, Tuple
 
+from computation import run_computation
 from planner import AVAILABLE_TOOLS, NO_TOOL
 from tools import get_date_time, read_file_contents
 
@@ -14,7 +15,7 @@ def _find_file_path(user_input: str) -> Optional[str]:
     return None
 
 
-def execute_tool(tool_name: str, user_input: str) -> Tuple[str, str]:
+def execute_tool(tool_name: str, user_input: str, client, model: str) -> Tuple[str, str]:
     """Execute the planner's selected tool and return its name and result."""
     if tool_name == NO_TOOL:
         return NO_TOOL, "No tool was needed for this request."
@@ -25,6 +26,10 @@ def execute_tool(tool_name: str, user_input: str) -> Tuple[str, str]:
     if tool_name == "get_date_time":
         print("🔧 Calling get_date_time tool...")
         return tool_name, get_date_time()
+
+    if tool_name == "run_computation":
+        print("🔧 Generating and running a restricted computation...")
+        return tool_name, run_computation(client, model, user_input)
 
     file_path = _find_file_path(user_input)
     if not file_path:

@@ -1,4 +1,4 @@
-AVAILABLE_TOOLS = ("get_date_time", "read_file_contents")
+AVAILABLE_TOOLS = ("get_date_time", "read_file_contents", "run_computation")
 NO_TOOL = "none"
 
 
@@ -14,7 +14,8 @@ def plan_tool(client, model: str, user_input: str) -> str:
                     "Choose the single best tool for the user's request from this "
                     f"allowlist: {tool_options}. Return only the exact tool name. "
                     "Return 'none' when no listed tool is needed. Do not invent "
-                    "tools or return arguments."
+                    "tools or return arguments. Choose run_computation when the "
+                    "request needs arithmetic, math, or another local computation."
                 ),
             },
             {"role": "user", "content": user_input},
