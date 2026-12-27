@@ -4,11 +4,18 @@ import re
 import statistics
 import subprocess
 import sys
-from typing import Dict, Set
+from decimal import Decimal, InvalidOperation
+from typing import Set
 
 
 _MAX_CODE_LENGTH = 8000
 _MAX_AST_NODES = 300
+_MATH_REQUEST = re.compile(
+    r"\d\s*[+\-*/%^]\s*\d|\b(?:plus|minus|times|multiplied|divided|"
+    r"square|squared|cube|cubed|square root|average|mean|median|"
+    r"factorial|percentage|percent)\b",
+    re.IGNORECASE,
+)
 _ALLOWED_BUILTINS = {
     "abs": abs,
     "all": all,
@@ -93,8 +100,13 @@ exec(compile(source, "<generated-computation>", "exec"), safe, safe)
 
 
 def _validate_code(source: str) -> None:
-    if not source or len(source) > _MAX_CODE_LENGTH:
-        raise ValueError("Generated code is empty or exceeds the size limit.")
+    if not source.strip():
+        raise ValueError("The computation model returned empty code.")
+    if len(source) > _MAX_CODE_LENGTH:
+        raise ValueError(
+            f"Generated code exceeds the {_MAX_CODE_LENGTH:,}-character limit "
+            f"({len(source):,} characters)."
+        )
     try:
         tree = ast.parse(source, mode="exec")
     except SyntaxError as error:
@@ -136,32 +148,29 @@ def _validate_code(source: str) -> None:
                 raise ValueError("Generated code may only call approved functions.")
 
 
-def run_computation(client, model: str, question: str) -> str:
-    response = client.chat.completions.create(
-        model=model,
-        messages=[
-            {
-                "role": "system",
-                "content": (
-                    "Write a short Python program to solve the user's computation "
-                    "request. Return only Python code, with no Markdown fences or "
-                    "explanation. Do not use imports, attributes, file or network "
-                    "access, or any operations other than local computation. Use "
-                    "only arithmetic, variables, simple functions, conditionals, "
-                    "loops, lists, and the provided built-ins/math/statistics "
-                    "functions. Print only the final answer. The program runs with "
-                    "a small time, code-size, loop, and output limit."
-                ),
-            },
-            {"role": "user", "content": question},
-        ],
+def _validate_math_result(question: str, code: str, output: str) -> str:
+    if not _MATH_REQUEST.search(question):
+        return ""
+    tree = ast.parse(code, mode="exec")
+    contains_operation = any(
+        isinstance(node, ast.BinOp)
+        or (
+            isinstance(node, ast.Call)
+            and isinstance(node.func, ast.Name)
+            and node.func.id != "print"
+        )
+        for node in ast.walk(tree)
     )
-    code = response.choices[0].message.content
-    if code is None:
-        raise ValueError("The computation model returned no code.")
-    code = re.sub(r"^\s*```(?:python)?\s*|\s*```\s*$", "", code.strip(), flags=re.IGNORECASE)
-    _validate_code(code)
+    if not contains_operation:
+        return "The code did not perform a calculation."
+    try:
+        Decimal(output)
+    except InvalidOperation:
+        return "The code did not print a numeric result."
+    return ""
 
+
+def _execute_code(code: str) -> str:
     try:
         result = subprocess.run(
             [sys.executable, "-I", "-S", "-c", _WORKER],
@@ -181,3 +190,62 @@ def run_computation(client, model: str, question: str) -> str:
     if not output:
         raise ValueError("The generated computation returned no answer.")
     return output
+
+
+def run_computation(client, model: str, question: str) -> str:
+    system_prompt = (
+        "Write a short Python program to solve the user's computation request. "
+        "Return only Python code, with no Markdown fences or explanation. Do not "
+        "use imports, attributes, file or network access, or any operations other "
+        "than local computation. Use only arithmetic, variables, simple functions, "
+        "conditionals, loops, lists, and the provided built-ins/math/statistics "
+        "functions. Print only the computed final answer, never a placeholder or "
+        "a hardcoded answer. For simple arithmetic, use one print(...) statement. "
+        "For example, for 'What is 2+3?' write print(2 + 3); for '5 squared plus "
+        "2 cubed' write print(5**2 + 2**3). Interpret square as power 2 and cube "
+        "as power 3 in arithmetic. The program runs with a small time, code-size, "
+        "loop, and output limit."
+    )
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": question},
+    ]
+
+    for attempt in range(2):
+        response = client.chat.completions.create(model=model, messages=messages)
+        code = response.choices[0].message.content
+        if code is None:
+            raise ValueError("The computation model returned no code.")
+        code = re.sub(
+            r"^\s*```(?:python)?\s*|\s*```\s*$",
+            "",
+            code.strip(),
+            flags=re.IGNORECASE,
+        )
+        if code.strip():
+            print("🧾 Generated code:")
+            print(code[:_MAX_CODE_LENGTH])
+            if len(code) > _MAX_CODE_LENGTH:
+                print("... (truncated for display)")
+        _validate_code(code)
+        output = _execute_code(code)
+        feedback = _validate_math_result(question, code, output)
+        if not feedback:
+            return output
+        if attempt == 0:
+            print("Generated code did not compute the requested result; retrying.")
+            messages.extend(
+                [
+                    {"role": "assistant", "content": code},
+                    {
+                        "role": "user",
+                        "content": (
+                            f"That code was rejected: {feedback} Rewrite it to "
+                            "compute the user's requested result and print that "
+                            "result. Return code only."
+                        ),
+                    },
+                ]
+            )
+        else:
+            raise ValueError(f"Generated code is not a valid answer: {feedback}")

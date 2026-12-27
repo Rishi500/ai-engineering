@@ -44,6 +44,11 @@ while True:
         continue
 
     tool_name = plan_tool(client, model, question)
+    if tool_name == "none":
+        print("🧭 Plan: No tool needed; answer directly.")
+    else:
+        print(f"🧭 Plan: Use tool '{tool_name}'.")
+
     try:
         used_tool, tool_result = execute_tool(tool_name, question, client, model)
     except (OSError, UnicodeError, ValueError) as error:
