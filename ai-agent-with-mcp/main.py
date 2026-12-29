@@ -56,7 +56,10 @@ async def run() -> None:
 
 def main() -> None:
     load_dotenv(Path(__file__).with_name(".env"))
-    asyncio.run(run())
+    try:
+        asyncio.run(run())
+    except KeyboardInterrupt:
+        print("\nGoodbye!")
 
 
 if __name__ == "__main__":
